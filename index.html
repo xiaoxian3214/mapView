@@ -38,7 +38,28 @@
             border-bottom: 1px solid #f5f5f5;
             color: #333;
             user-select: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
         }
+        #sidebar .item .right {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: #666;
+        }
+        #sidebar .item .meta {
+            font-weight: 600;
+        }
+        #sidebar .item .badge {
+            font-size: 12px;
+            padding: 2px 6px;
+            border: 1px solid #eee;
+            border-radius: 10px;
+        }
+        #sidebar .item.active .right { color: #d0021b; }
+        #sidebar .item.active .badge { border-color: #f3caca; }
         #sidebar .item.active {
             color: #d0021b;
             font-weight: 600;
@@ -494,18 +515,26 @@
                     for (let i = 0; i < list.length; i++) {
                         const item = list[i];
                         const shortName = getShortName(item.name);
+                        const price = item.double_night_price;
+                        const tier = item.brand_tier || '';
                         const marker = new AMap.Marker({
                             position: [item.longitude, item.latitude],
                             map: map,
                             title: shortName,
                             label: {
-                                content: shortName,
+                                content: shortName + (price ? ' · ¥' + price : ''),
                                 direction: 'right',
                                 offset: new AMap.Pixel(10, -10)
                             }
                         });
+                        const infoHtml = (
+                            '<h3>' + item.name + '</h3>' +
+                            (price ? '<p>双晚价：¥' + price + '</p>' : '') +
+                            (tier ? '<p>档次：' + tier + '</p>' : '') +
+                            '<p>地址：' + (item.formatted_address || '') + '</p>'
+                        );
                         const infoWindow = new AMap.InfoWindow({
-                            content: '<h3>' + item.name + '</h3><p>地址：' + (item.formatted_address || '') + '</p>',
+                            content: infoHtml,
                             offset: new AMap.Pixel(0, -30)
                         });
                         marker.on('click', function() {
@@ -516,8 +545,25 @@
 
                         const li = document.createElement('div');
                         li.className = 'item';
-                        li.textContent = shortName;
                         li.title = item.name;
+                        const leftText = document.createElement('span');
+                        leftText.textContent = shortName;
+                        const rightBox = document.createElement('span');
+                        rightBox.className = 'right';
+                        if (price) {
+                            const priceEl = document.createElement('span');
+                            priceEl.className = 'meta';
+                            priceEl.textContent = '¥' + price;
+                            rightBox.appendChild(priceEl);
+                        }
+                        if (tier) {
+                            const badgeEl = document.createElement('span');
+                            badgeEl.className = 'badge';
+                            badgeEl.textContent = tier;
+                            rightBox.appendChild(badgeEl);
+                        }
+                        li.appendChild(leftText);
+                        li.appendChild(rightBox);
                         li.addEventListener('click', function() {
                             infoWindow.open(map, marker.getPosition());
                             setActive(i);
