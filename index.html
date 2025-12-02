@@ -74,6 +74,8 @@
             border-bottom: 1px solid #eee;
             font-weight: 600;
         }
+        #sidebar .header .title-row { display: flex; align-items: center; justify-content: space-between; }
+        #search { width: 100%; box-sizing: border-box; margin-top: 8px; padding: 6px 8px; border: 1px solid #ddd; border-radius: 4px; }
         #resizer {
             position: absolute;
             right: 0;
@@ -132,7 +134,7 @@
     <button id="toggle">列表</button>
     <div id="overlay"></div>
     <div id="sidebar">
-        <div class="header">酒店列表（简称）<button id="collapse">隐藏</button></div>
+        <div class="header"><div class="title-row">酒店列表（简称）<button id="collapse">隐藏</button></div><input id="search" type="text" placeholder="搜索酒店/地址"></div>
         <div id="list"></div>
         <div id="resizer"></div>
     </div>
@@ -461,6 +463,7 @@
 
         const markers = [];
         const listItems = [];
+        let hotelList = [];
         let activeIndex = -1;
         const mql = window.matchMedia('(max-width: 768px)');
         const savedWidth = localStorage.getItem('sidebarWidth');
@@ -511,6 +514,7 @@
             fetch('geocoded_hotels.json')
                 .then(function(res) { return res.json(); })
                 .then(function(list) {
+                    hotelList = list;
                     const listEl = document.getElementById('list');
                     for (let i = 0; i < list.length; i++) {
                         const item = list[i];
@@ -582,9 +586,38 @@
                 });
         }
 
+        function applyFilter(q) {
+            const kw = (q || '').toLowerCase();
+            if (!markers.length) return;
+            const visible = [];
+            let first = -1;
+            for (let i = 0; i < markers.length; i++) {
+                const it = hotelList[i] || {};
+                const sn = getShortName(it.name || '').toLowerCase();
+                const nm = (it.name || '').toLowerCase();
+                const aq = (it.address_query || '').toLowerCase();
+                const addr = (it.formatted_address || '').toLowerCase();
+                const match = !kw || sn.indexOf(kw) >= 0 || nm.indexOf(kw) >= 0 || aq.indexOf(kw) >= 0 || addr.indexOf(kw) >= 0;
+                if (match) {
+                    listItems[i].style.display = '';
+                    markers[i].setMap(map);
+                    visible.push(markers[i]);
+                    if (first === -1) first = i;
+                } else {
+                    listItems[i].style.display = 'none';
+                    markers[i].setMap(null);
+                }
+            }
+            if (visible.length > 0) {
+                map.setFitView(visible);
+                setActive(first);
+            }
+        }
+
         const toggleBtn = document.getElementById('toggle');
         const overlay = document.getElementById('overlay');
         const collapseBtn = document.getElementById('collapse');
+        const searchEl = document.getElementById('search');
         const savedCollapsedValue = localStorage.getItem('sidebarCollapsed');
         if (savedCollapsedValue === null || savedCollapsedValue === '1') {
             document.body.classList.add('sidebar-collapsed');
@@ -604,6 +637,7 @@
             document.body.classList.add('sidebar-collapsed');
             localStorage.setItem('sidebarCollapsed', '1');
         });
+        searchEl.addEventListener('input', function() { applyFilter(searchEl.value); });
 
         const resizer = document.getElementById('resizer');
         let startX = 0;
