@@ -539,8 +539,10 @@
         const toggleBtn = document.getElementById('toggle');
         const overlay = document.getElementById('overlay');
         const collapseBtn = document.getElementById('collapse');
-        const savedCollapsed = localStorage.getItem('sidebarCollapsed') === '1';
-        if (savedCollapsed) document.body.classList.add('sidebar-collapsed');
+        const savedCollapsedValue = localStorage.getItem('sidebarCollapsed');
+        if (savedCollapsedValue === null || savedCollapsedValue === '1') {
+            document.body.classList.add('sidebar-collapsed');
+        }
         toggleBtn.addEventListener('click', function() {
             if (mql.matches) {
                 document.body.classList.toggle('sidebar-open');
