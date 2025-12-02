@@ -1,0 +1,2151 @@
+[
+    {
+        "name": "你好 - 北京传媒大学酒店",
+        "address_query": "北京传媒大学酒店",
+        "latitude": 39.909215,
+        "longitude": 116.554639,
+        "formatted_address": "北京市朝阳区传媒大学(地铁站)"
+    },
+    {
+        "name": "你好 - 北京朝阳站达美中心酒店",
+        "address_query": "北京朝阳站达美中心酒店",
+        "latitude": 39.936273,
+        "longitude": 116.516565,
+        "formatted_address": "北京市朝阳区北京朝阳站达美中心(南门)"
+    },
+    {
+        "name": "你好 - 北京新国展首都机场酒店",
+        "address_query": "北京新国展首都机场酒店",
+        "latitude": 40.070119,
+        "longitude": 116.549372,
+        "formatted_address": "北京市顺义区新国展"
+    },
+    {
+        "name": "全季 - 北京798艺术区酒店",
+        "address_query": "全季北京798艺术区酒店",
+        "latitude": 39.984289,
+        "longitude": 116.496909,
+        "formatted_address": "北京市朝阳区北京798艺术区(东1门)"
+    },
+    {
+        "name": "全季 - 北京通州环球运河大街酒店",
+        "address_query": "全季北京通州环球运河大街酒店",
+        "latitude": 39.916403,
+        "longitude": 116.72923,
+        "formatted_address": "北京市通州区"
+    },
+    {
+        "name": "全季 - 北京首都机场新国展酒店",
+        "address_query": "全季北京首都机场新国展酒店",
+        "latitude": 40.070119,
+        "longitude": 116.549372,
+        "formatted_address": "北京市顺义区新国展"
+    },
+    {
+        "name": "全季 - 北京广渠路酒店",
+        "address_query": "全季北京广渠路酒店",
+        "latitude": 39.921425,
+        "longitude": 116.439075,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)"
+    },
+    {
+        "name": "全季 - 北京欢乐谷酒店",
+        "address_query": "全季北京欢乐谷酒店",
+        "latitude": 39.866102,
+        "longitude": 116.497044,
+        "formatted_address": "北京市朝阳区北京欢乐谷"
+    },
+    {
+        "name": "全季 - 北京朝阳路酒店",
+        "address_query": "全季北京朝阳路酒店",
+        "latitude": 39.921425,
+        "longitude": 116.439075,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)"
+    },
+    {
+        "name": "全季 - 北京顺义燕京桥酒店",
+        "address_query": "全季北京顺义燕京桥酒店",
+        "latitude": 40.117273,
+        "longitude": 116.660558,
+        "formatted_address": "北京市顺义区燕京桥"
+    },
+    {
+        "name": "全季 - 北京传媒大学朝阳北路酒店",
+        "address_query": "全季北京传媒大学朝阳北路酒店",
+        "latitude": 39.909215,
+        "longitude": 116.554639,
+        "formatted_address": "北京市朝阳区传媒大学(地铁站)"
+    },
+    {
+        "name": "全季 - 北京十里河地铁站酒店",
+        "address_query": "全季北京十里河地铁站酒店",
+        "latitude": 39.863492,
+        "longitude": 116.461467,
+        "formatted_address": "北京市朝阳区北京十里河"
+    },
+    {
+        "name": "全季 - 北京平谷区政府酒店",
+        "address_query": "全季北京平谷区政府酒店",
+        "latitude": 40.140805,
+        "longitude": 117.121589,
+        "formatted_address": "北京市平谷区"
+    },
+    {
+        "name": "全季 - 北京通州环球运河商务区酒店",
+        "address_query": "全季北京通州环球运河商务区酒店",
+        "latitude": 39.914004,
+        "longitude": 116.657051,
+        "formatted_address": "北京市通州区运河商务区"
+    },
+    {
+        "name": "全季 - 北京怀柔万达广场酒店",
+        "address_query": "全季北京怀柔万达广场酒店",
+        "latitude": 40.316679,
+        "longitude": 116.629818,
+        "formatted_address": "北京市怀柔区万达广场(北京怀柔店)"
+    },
+    {
+        "name": "全季 - 北京首都机场李桥酒店",
+        "address_query": "全季北京首都机场李桥酒店",
+        "latitude": 40.046892,
+        "longitude": 116.662702,
+        "formatted_address": "北京市顺义区李桥"
+    },
+    {
+        "name": "全季 - 北京通州潞苑东路会议中心酒店",
+        "address_query": "全季北京通州潞苑东路会议中心酒店",
+        "latitude": 39.937725,
+        "longitude": 116.684447,
+        "formatted_address": "北京市通州区潞苑东路"
+    },
+    {
+        "name": "全季 - 北京通州宋庄安贞医院酒店",
+        "address_query": "全季北京通州宋庄安贞医院酒店",
+        "latitude": 39.948726,
+        "longitude": 116.726846,
+        "formatted_address": "北京市通州区宋庄"
+    },
+    {
+        "name": "全季 - 北京通州安贞医院潞苑南大街酒店",
+        "address_query": "全季北京通州安贞医院潞苑南大街酒店",
+        "latitude": 39.931599,
+        "longitude": 116.691816,
+        "formatted_address": "北京市通州区潞苑南大街"
+    },
+    {
+        "name": "全季 - 北京亦庄京东智能产业园酒店",
+        "address_query": "全季北京亦庄京东智能产业园酒店",
+        "latitude": 39.763089,
+        "longitude": 116.595881,
+        "formatted_address": "北京市通州区京东智能产业园(亦庄)"
+    },
+    {
+        "name": "全季 - 北京通州北大人民医院酒店",
+        "address_query": "全季北京通州北大人民医院酒店",
+        "latitude": 39.916403,
+        "longitude": 116.72923,
+        "formatted_address": "北京市通州区"
+    },
+    {
+        "name": "全季 - 北京顺义南法信酒店",
+        "address_query": "全季北京顺义南法信酒店",
+        "latitude": 40.127937,
+        "longitude": 116.618142,
+        "formatted_address": "北京市顺义区南法信"
+    },
+    {
+        "name": "全季 - 北京传媒大学朝阳路酒店",
+        "address_query": "全季北京传媒大学朝阳路酒店",
+        "latitude": 39.909215,
+        "longitude": 116.554639,
+        "formatted_address": "北京市朝阳区传媒大学(地铁站)"
+    },
+    {
+        "name": "全季 - 北京通州环球通朝大街酒店",
+        "address_query": "全季北京通州环球通朝大街酒店",
+        "latitude": 39.892086,
+        "longitude": 116.640504,
+        "formatted_address": "北京市通州区通朝大街"
+    },
+    {
+        "name": "全季 - 北京顺义会展中心首都机场酒店",
+        "address_query": "全季北京顺义会展中心首都机场酒店",
+        "latitude": 40.082857,
+        "longitude": 116.526292,
+        "formatted_address": "北京市顺义区全季北京顺义会展中心首都机场酒店(装修中)"
+    },
+    {
+        "name": "宜必思 - 北京长楹天街酒店",
+        "address_query": "宜必思北京长楹天街酒店",
+        "latitude": 39.924971,
+        "longitude": 116.599655,
+        "formatted_address": "北京市朝阳区北京(迦斓文化)长楹天街"
+    },
+    {
+        "name": "宜必思 - 北京朝阳大悦城酒店",
+        "address_query": "宜必思北京朝阳大悦城酒店",
+        "latitude": 39.924476,
+        "longitude": 116.517742,
+        "formatted_address": "北京市朝阳区朝阳大悦城(21号门)"
+    },
+    {
+        "name": "宜必思尚品 - 北京新国展首都机场酒店",
+        "address_query": "宜必思尚品北京新国展首都机场酒店",
+        "latitude": 40.070119,
+        "longitude": 116.549372,
+        "formatted_address": "北京市顺义区新国展"
+    },
+    {
+        "name": "星程 - 北京国贸酒店",
+        "address_query": "星程北京国贸酒店",
+        "latitude": 39.90986,
+        "longitude": 116.45885,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)国贸"
+    },
+    {
+        "name": "星程 - 北京新国展空港工业园区酒店",
+        "address_query": "星程北京新国展空港工业园区酒店",
+        "latitude": 40.089406,
+        "longitude": 116.536986,
+        "formatted_address": "北京市顺义区新国展空港街道"
+    },
+    {
+        "name": "星程 - 北京首都机场新国展酒店",
+        "address_query": "星程北京首都机场新国展酒店",
+        "latitude": 40.070119,
+        "longitude": 116.549372,
+        "formatted_address": "北京市顺义区新国展"
+    },
+    {
+        "name": "星程 - 北京新国展后沙峪酒店",
+        "address_query": "星程北京新国展后沙峪酒店",
+        "latitude": 40.097758,
+        "longitude": 116.536649,
+        "formatted_address": "北京市顺义区新国展后沙峪乡"
+    },
+    {
+        "name": "桔子酒店 - 北京首都机场新国展酒店",
+        "address_query": "桔子酒店北京首都机场新国展酒店",
+        "latitude": 40.070119,
+        "longitude": 116.549372,
+        "formatted_address": "北京市顺义区新国展"
+    },
+    {
+        "name": "桔子酒店 - 北京奥体中心鸟巢酒店",
+        "address_query": "桔子酒店北京奥体中心鸟巢酒店",
+        "latitude": 39.99333,
+        "longitude": 116.395784,
+        "formatted_address": "北京市朝阳区奥体中心(地铁站)国家体育场"
+    },
+    {
+        "name": "桔子酒店 - 北京鸟巢国家会议中心酒店",
+        "address_query": "桔子酒店北京鸟巢国家会议中心酒店",
+        "latitude": 39.918541,
+        "longitude": 116.460137,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)鸟巢(北京环球金融中心)"
+    },
+    {
+        "name": "桔子酒店 - 北京望京地铁站酒店",
+        "address_query": "桔子酒店北京望京地铁站酒店",
+        "latitude": 39.994428,
+        "longitude": 116.485707,
+        "formatted_address": "北京市朝阳区北京望京"
+    },
+    {
+        "name": "桔子酒店 - 北京国贸劲松地铁站酒店",
+        "address_query": "桔子酒店北京国贸劲松地铁站酒店",
+        "latitude": 39.886898,
+        "longitude": 116.467058,
+        "formatted_address": "北京市朝阳区国贸劲松街道"
+    },
+    {
+        "name": "桔子酒店 - 北京国贸大望路酒店",
+        "address_query": "桔子酒店北京国贸大望路酒店",
+        "latitude": 39.910344,
+        "longitude": 116.480575,
+        "formatted_address": "北京市朝阳区国贸大望路"
+    },
+    {
+        "name": "桔子酒店 - 北京亦庄经济开发区酒店",
+        "address_query": "桔子酒店北京亦庄经济开发区酒店",
+        "latitude": 39.787992,
+        "longitude": 116.514631,
+        "formatted_address": "北京市大兴区亦庄经济开发区"
+    },
+    {
+        "name": "桔子酒店 - 北京高碑店文化园广渠路酒店",
+        "address_query": "桔子酒店北京高碑店文化园广渠路酒店",
+        "latitude": 39.89332,
+        "longitude": 116.476387,
+        "formatted_address": "北京市朝阳区高碑店乡广渠路"
+    },
+    {
+        "name": "桔子酒店 - 北京通州环球度假区酒店",
+        "address_query": "桔子酒店北京通州环球度假区酒店",
+        "latitude": 39.854556,
+        "longitude": 116.681936,
+        "formatted_address": "北京市通州区环球度假区"
+    },
+    {
+        "name": "桔子酒店 - 北京怀柔中心万达广场酒店",
+        "address_query": "桔子酒店北京怀柔中心万达广场酒店",
+        "latitude": 40.316679,
+        "longitude": 116.629818,
+        "formatted_address": "北京市怀柔区万达广场(北京怀柔店)"
+    },
+    {
+        "name": "桔子酒店 - 北京首都机场孙河酒店",
+        "address_query": "桔子酒店北京首都机场孙河酒店",
+        "latitude": 40.041132,
+        "longitude": 116.521734,
+        "formatted_address": "北京市朝阳区首都机场街道孙河乡"
+    },
+    {
+        "name": "桔子酒店 - 北京国贸地铁站酒店",
+        "address_query": "桔子酒店北京国贸地铁站酒店",
+        "latitude": 39.90986,
+        "longitude": 116.45885,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)国贸"
+    },
+    {
+        "name": "桔子酒店 - 北京通州环球北运河酒店",
+        "address_query": "桔子酒店北京通州环球北运河酒店",
+        "latitude": 39.849959,
+        "longitude": 116.76937,
+        "formatted_address": "北京市通州区北运河"
+    },
+    {
+        "name": "桔子酒店 - 北京传媒大学双桥地铁站万达广场酒店",
+        "address_query": "桔子酒店北京传媒大学双桥地铁站万达广场酒店",
+        "latitude": 39.908794,
+        "longitude": 116.576288,
+        "formatted_address": "北京市朝阳区传媒大学(地铁站)双桥万达广场(1号门)"
+    },
+    {
+        "name": "桔子酒店 - 北京平谷万达广场酒店",
+        "address_query": "桔子酒店北京平谷万达广场酒店",
+        "latitude": 40.159733,
+        "longitude": 117.120575,
+        "formatted_address": "北京市平谷区万达广场(北京平谷店)"
+    },
+    {
+        "name": "桔子酒店 - 北京第二外国语学院褡裢坡地铁站酒店",
+        "address_query": "桔子酒店北京第二外国语学院褡裢坡地铁站酒店",
+        "latitude": 39.924021,
+        "longitude": 116.563961,
+        "formatted_address": "北京市朝阳区北京第二外国语学院褡裢坡(地铁站)"
+    },
+    {
+        "name": "桔子酒店 - 北京欢乐谷五方桥酒店",
+        "address_query": "桔子酒店北京欢乐谷五方桥酒店",
+        "latitude": 39.869285,
+        "longitude": 116.54842,
+        "formatted_address": "北京市朝阳区北京欢乐谷五方桥"
+    },
+    {
+        "name": "汉庭 - 北京丽都广场将台西地铁站酒店",
+        "address_query": "汉庭北京丽都广场将台西地铁站酒店",
+        "latitude": 39.972663,
+        "longitude": 116.480045,
+        "formatted_address": "北京市朝阳区丽都将台西(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京三里屯SOHO太古里酒店",
+        "address_query": "汉庭北京三里屯SOHO太古里酒店",
+        "latitude": 39.915998,
+        "longitude": 116.439978,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)三里屯太古(国雅大厦店)"
+    },
+    {
+        "name": "汉庭 - 北京安贞酒店",
+        "address_query": "汉庭北京安贞酒店",
+        "latitude": 39.96671,
+        "longitude": 116.406089,
+        "formatted_address": "北京市朝阳区安贞"
+    },
+    {
+        "name": "汉庭 - 北京传媒大学地铁站酒店",
+        "address_query": "汉庭北京传媒大学地铁站酒店",
+        "latitude": 39.909215,
+        "longitude": 116.554639,
+        "formatted_address": "北京市朝阳区传媒大学(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京华贸远洋中心酒店",
+        "address_query": "汉庭北京华贸远洋中心酒店",
+        "latitude": 39.921425,
+        "longitude": 116.439075,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)"
+    },
+    {
+        "name": "汉庭 - 北京朝阳站火车站酒店",
+        "address_query": "汉庭北京朝阳站火车站酒店",
+        "latitude": 39.944863,
+        "longitude": 116.509202,
+        "formatted_address": "北京市朝阳区北京朝阳站"
+    },
+    {
+        "name": "汉庭 - 北京长虹桥团结湖地铁站酒店",
+        "address_query": "汉庭北京长虹桥团结湖地铁站酒店",
+        "latitude": 39.929484,
+        "longitude": 116.469119,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)长虹桥团结湖"
+    },
+    {
+        "name": "汉庭 - 北京燕莎三元东桥酒店",
+        "address_query": "汉庭北京燕莎三元东桥酒店",
+        "latitude": 39.954326,
+        "longitude": 116.459164,
+        "formatted_address": "北京市朝阳区三元东桥"
+    },
+    {
+        "name": "汉庭 - 北京水立方安华桥地铁站酒店",
+        "address_query": "汉庭北京水立方安华桥地铁站酒店",
+        "latitude": 39.968653,
+        "longitude": 116.394159,
+        "formatted_address": "北京市朝阳区安华桥(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京欢乐谷王四营桥酒店",
+        "address_query": "汉庭北京欢乐谷王四营桥酒店",
+        "latitude": 39.869632,
+        "longitude": 116.530665,
+        "formatted_address": "北京市朝阳区北京欢乐谷王四营桥"
+    },
+    {
+        "name": "汉庭 - 北京安贞桥西店",
+        "address_query": "汉庭北京安贞桥西店",
+        "latitude": 39.968847,
+        "longitude": 116.406952,
+        "formatted_address": "北京市朝阳区安贞桥"
+    },
+    {
+        "name": "汉庭 - 北京国贸四惠地铁站酒店",
+        "address_query": "汉庭北京国贸四惠地铁站酒店",
+        "latitude": 39.90986,
+        "longitude": 116.45885,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)国贸"
+    },
+    {
+        "name": "汉庭 - 北京亦庄北神树地铁站酒店",
+        "address_query": "汉庭北京亦庄北神树地铁站酒店",
+        "latitude": 39.818596,
+        "longitude": 116.552736,
+        "formatted_address": "北京市通州区北神树(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京平谷世纪广场酒店",
+        "address_query": "汉庭北京平谷世纪广场酒店",
+        "latitude": 40.14566,
+        "longitude": 117.10964,
+        "formatted_address": "北京市平谷区平谷世纪广场(公交站)"
+    },
+    {
+        "name": "汉庭 - 北京新国展酒店",
+        "address_query": "汉庭北京新国展酒店",
+        "latitude": 40.070119,
+        "longitude": 116.549372,
+        "formatted_address": "北京市顺义区新国展"
+    },
+    {
+        "name": "汉庭 - 北京工业大学平乐园地铁站酒店",
+        "address_query": "汉庭北京工业大学平乐园地铁站酒店",
+        "latitude": 39.885275,
+        "longitude": 116.477307,
+        "formatted_address": "北京市朝阳区北京工业大学平乐园(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京欢乐谷垡头地铁站酒店",
+        "address_query": "汉庭北京欢乐谷垡头地铁站酒店",
+        "latitude": 39.860728,
+        "longitude": 116.511821,
+        "formatted_address": "北京市朝阳区北京欢乐谷垡头(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京怀柔中心酒店",
+        "address_query": "汉庭北京怀柔中心酒店",
+        "latitude": 40.317003,
+        "longitude": 116.631974,
+        "formatted_address": "北京市怀柔区"
+    },
+    {
+        "name": "汉庭 - 北京三元桥燕莎大使馆酒店",
+        "address_query": "汉庭北京三元桥燕莎大使馆酒店",
+        "latitude": 39.956767,
+        "longitude": 116.450082,
+        "formatted_address": "北京市朝阳区北京三元桥"
+    },
+    {
+        "name": "汉庭 - 北京通州会议中心酒店",
+        "address_query": "汉庭北京通州会议中心酒店",
+        "latitude": 39.916403,
+        "longitude": 116.72923,
+        "formatted_address": "北京市通州区"
+    },
+    {
+        "name": "汉庭 - 北京三里屯工体酒店",
+        "address_query": "汉庭北京三里屯工体酒店",
+        "latitude": 39.937652,
+        "longitude": 116.453504,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)三里屯"
+    },
+    {
+        "name": "汉庭 - 北京酒仙桥798将台地铁站酒店",
+        "address_query": "汉庭北京酒仙桥798将台地铁站酒店",
+        "latitude": 39.971026,
+        "longitude": 116.490213,
+        "formatted_address": "北京市朝阳区酒仙桥将台(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京传媒大学褡裢坡地铁站酒店",
+        "address_query": "汉庭北京传媒大学褡裢坡地铁站酒店",
+        "latitude": 39.919971,
+        "longitude": 116.574424,
+        "formatted_address": "北京市朝阳区北京(迦斓文化)传媒大学(地铁站)褡裢坡村"
+    },
+    {
+        "name": "汉庭 - 北京工体东直门酒店",
+        "address_query": "汉庭北京工体东直门酒店",
+        "latitude": 39.918609,
+        "longitude": 116.460044,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)东直门(北京环球金融中心)"
+    },
+    {
+        "name": "汉庭 - 北京朝阳八里桥地铁站酒店",
+        "address_query": "汉庭北京朝阳八里桥地铁站酒店",
+        "latitude": 39.906121,
+        "longitude": 116.618658,
+        "formatted_address": "北京市朝阳区八里桥(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京郎辛庄地铁站酒店",
+        "address_query": "汉庭北京郎辛庄地铁站酒店",
+        "latitude": 39.856496,
+        "longitude": 116.569826,
+        "formatted_address": "北京市朝阳区郎辛庄(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京会议中心望京来广营酒店",
+        "address_query": "汉庭北京会议中心望京来广营酒店",
+        "latitude": 40.023627,
+        "longitude": 116.457823,
+        "formatted_address": "北京市朝阳区北京会议中心(东门)望京来广营"
+    },
+    {
+        "name": "汉庭 - 北京怀柔滨湖路酒店",
+        "address_query": "汉庭北京怀柔滨湖路酒店",
+        "latitude": 40.32525,
+        "longitude": 116.636574,
+        "formatted_address": "北京市怀柔区滨湖南街"
+    },
+    {
+        "name": "汉庭 - 北京亦庄开发区科创五街酒店",
+        "address_query": "汉庭北京亦庄开发区科创五街酒店",
+        "latitude": 39.806464,
+        "longitude": 116.538906,
+        "formatted_address": "北京市通州区北京亦庄开发区科创五街"
+    },
+    {
+        "name": "汉庭 - 北京怀柔杨宋电影学院酒店",
+        "address_query": "汉庭北京怀柔杨宋电影学院酒店",
+        "latitude": 40.288873,
+        "longitude": 116.682594,
+        "formatted_address": "北京市怀柔区杨宋"
+    },
+    {
+        "name": "汉庭 - 北京亦庄马驹桥酒店",
+        "address_query": "汉庭北京亦庄马驹桥酒店",
+        "latitude": 39.797002,
+        "longitude": 116.510903,
+        "formatted_address": "北京市大兴区亦庄"
+    },
+    {
+        "name": "汉庭 - 北京新国展祥云小镇酒店",
+        "address_query": "汉庭北京新国展祥云小镇酒店",
+        "latitude": 40.087425,
+        "longitude": 116.536254,
+        "formatted_address": "北京市顺义区祥云小镇(公交站)"
+    },
+    {
+        "name": "汉庭 - 北京朝阳门雅宝路儿研所酒店",
+        "address_query": "汉庭北京朝阳门雅宝路儿研所酒店",
+        "latitude": 39.915608,
+        "longitude": 116.434948,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)朝阳门雅宝路(公交站)"
+    },
+    {
+        "name": "汉庭 - 北京望京798草场地艺术区酒店",
+        "address_query": "汉庭北京望京798草场地艺术区酒店",
+        "latitude": 40.000484,
+        "longitude": 116.504149,
+        "formatted_address": "北京市朝阳区北京望京草场地艺术区"
+    },
+    {
+        "name": "汉庭 - 北京朝阳站大悦城酒店",
+        "address_query": "汉庭北京朝阳站大悦城酒店",
+        "latitude": 39.925355,
+        "longitude": 116.517863,
+        "formatted_address": "北京市朝阳区北京朝阳站朝阳大悦城(11号门)"
+    },
+    {
+        "name": "汉庭 - 北京亦庄京东智能产业园酒店",
+        "address_query": "汉庭北京亦庄京东智能产业园酒店",
+        "latitude": 39.763089,
+        "longitude": 116.595881,
+        "formatted_address": "北京市通州区京东智能产业园(亦庄)"
+    },
+    {
+        "name": "汉庭 - 北京首都机场南法信酒店",
+        "address_query": "汉庭北京首都机场南法信酒店",
+        "latitude": 40.127937,
+        "longitude": 116.618142,
+        "formatted_address": "北京市顺义区南法信"
+    },
+    {
+        "name": "汉庭 - 北京望京地铁站酒店",
+        "address_query": "汉庭北京望京地铁站酒店",
+        "latitude": 39.994428,
+        "longitude": 116.485707,
+        "formatted_address": "北京市朝阳区北京望京"
+    },
+    {
+        "name": "汉庭 - 北京朝阳站东广场酒店",
+        "address_query": "汉庭北京朝阳站东广场酒店",
+        "latitude": 39.945274,
+        "longitude": 116.510812,
+        "formatted_address": "北京市朝阳区北京朝阳站东广场"
+    },
+    {
+        "name": "汉庭 - 北京潘家园劲松地铁站酒店",
+        "address_query": "汉庭北京潘家园劲松地铁站酒店",
+        "latitude": 39.884467,
+        "longitude": 116.461422,
+        "formatted_address": "北京市朝阳区潘家园劲松(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京国展光熙门地铁站酒店",
+        "address_query": "汉庭北京国展光熙门地铁站酒店",
+        "latitude": 39.968977,
+        "longitude": 116.435661,
+        "formatted_address": "北京市朝阳区汉庭北京国展光熙门地铁站酒店"
+    },
+    {
+        "name": "汉庭 - 北京欢乐谷双合地铁站酒店",
+        "address_query": "汉庭北京欢乐谷双合地铁站酒店",
+        "latitude": 39.864813,
+        "longitude": 116.534377,
+        "formatted_address": "北京市朝阳区汉庭北京欢乐谷双合地铁站酒店"
+    },
+    {
+        "name": "汉庭优佳 - 北京首都机场新国展酒店",
+        "address_query": "汉庭优佳北京首都机场新国展酒店",
+        "latitude": 39.856753,
+        "longitude": 116.313492,
+        "formatted_address": "北京市丰台区汉庭优佳(北京丽泽商务区店)"
+    },
+    {
+        "name": "汉庭优佳 - 北京三元桥燕莎使馆区酒店",
+        "address_query": "汉庭优佳北京三元桥燕莎使馆区酒店",
+        "latitude": 39.956767,
+        "longitude": 116.450082,
+        "formatted_address": "北京市朝阳区北京三元桥"
+    },
+    {
+        "name": "汉庭优佳 - 北京国贸劲松地铁站酒店",
+        "address_query": "汉庭优佳北京国贸劲松地铁站酒店",
+        "latitude": 39.886898,
+        "longitude": 116.467058,
+        "formatted_address": "北京市朝阳区国贸劲松街道"
+    },
+    {
+        "name": "汉庭优佳 - 北京百子湾化工地铁站酒店",
+        "address_query": "汉庭优佳北京百子湾化工地铁站酒店",
+        "latitude": 39.887368,
+        "longitude": 116.503524,
+        "formatted_address": "北京市朝阳区百子湾化工(地铁站)"
+    },
+    {
+        "name": "汉庭优佳 - 北京望京科技园酒店",
+        "address_query": "汉庭优佳北京望京科技园酒店",
+        "latitude": 39.856753,
+        "longitude": 116.313492,
+        "formatted_address": "北京市丰台区汉庭优佳(北京丽泽商务区店)"
+    },
+    {
+        "name": "汉庭优佳 - 北京通州环球度假区酒店",
+        "address_query": "汉庭优佳北京通州环球度假区酒店",
+        "latitude": 39.856753,
+        "longitude": 116.313492,
+        "formatted_address": "北京市丰台区汉庭优佳(北京丽泽商务区店)"
+    },
+    {
+        "name": "汉庭优佳 - 北京酒仙桥朝阳站酒店",
+        "address_query": "汉庭优佳北京酒仙桥朝阳站酒店",
+        "latitude": 39.856753,
+        "longitude": 116.313492,
+        "formatted_address": "北京市丰台区汉庭优佳(北京丽泽商务区店)"
+    },
+    {
+        "name": "汉庭优佳 - 北京十里河地铁站酒店",
+        "address_query": "汉庭优佳北京十里河地铁站酒店",
+        "latitude": 39.856753,
+        "longitude": 116.313492,
+        "formatted_address": "北京市丰台区汉庭优佳(北京丽泽商务区店)"
+    },
+    {
+        "name": "海友 - 北京方庄地铁站酒店",
+        "address_query": "海友北京方庄地铁站酒店",
+        "latitude": 39.865864,
+        "longitude": 116.440244,
+        "formatted_address": "北京市丰台区方庄(地铁站)"
+    },
+    {
+        "name": "海友 - 北京通州环球运河商务区酒店",
+        "address_query": "海友北京通州环球运河商务区酒店",
+        "latitude": 39.914004,
+        "longitude": 116.657051,
+        "formatted_address": "北京市通州区运河商务区"
+    },
+    {
+        "name": "海友 - 北京国贸九龙山地铁站酒店",
+        "address_query": "海友北京国贸九龙山地铁站酒店",
+        "latitude": 39.90986,
+        "longitude": 116.45885,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)国贸"
+    },
+    {
+        "name": "海友 - 北京潘家园酒店",
+        "address_query": "海友北京潘家园酒店",
+        "latitude": 39.877842,
+        "longitude": 116.461407,
+        "formatted_address": "北京市朝阳区潘家园"
+    },
+    {
+        "name": "海友 - 北京顺义牛栏山酒店",
+        "address_query": "海友北京顺义牛栏山酒店",
+        "latitude": 40.212292,
+        "longitude": 116.657313,
+        "formatted_address": "北京市顺义区牛栏山"
+    },
+    {
+        "name": "海友 - 北京潘家园地铁站酒店",
+        "address_query": "海友北京潘家园地铁站酒店",
+        "latitude": 39.875387,
+        "longitude": 116.460926,
+        "formatted_address": "北京市朝阳区潘家园(地铁站)"
+    },
+    {
+        "name": "海友 - 北京望京地铁站酒店",
+        "address_query": "海友北京望京地铁站酒店",
+        "latitude": 39.994428,
+        "longitude": 116.485707,
+        "formatted_address": "北京市朝阳区北京望京"
+    },
+    {
+        "name": "海友 - 北京团结湖酒店",
+        "address_query": "海友北京团结湖酒店",
+        "latitude": 39.929484,
+        "longitude": 116.469119,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)团结湖"
+    },
+    {
+        "name": "海友 - 北京郎辛庄地铁站酒店",
+        "address_query": "海友北京郎辛庄地铁站酒店",
+        "latitude": 39.856496,
+        "longitude": 116.569826,
+        "formatted_address": "北京市朝阳区郎辛庄(地铁站)"
+    },
+    {
+        "name": "海友 - 北京传媒大学褡裢坡地铁站酒店",
+        "address_query": "海友北京传媒大学褡裢坡地铁站酒店",
+        "latitude": 39.919971,
+        "longitude": 116.574424,
+        "formatted_address": "北京市朝阳区北京(迦斓文化)传媒大学(地铁站)褡裢坡村"
+    },
+    {
+        "name": "海友 - 北京望京SOHO新荟城酒店",
+        "address_query": "海友北京望京SOHO新荟城酒店",
+        "latitude": 39.994428,
+        "longitude": 116.485707,
+        "formatted_address": "北京市朝阳区北京望京"
+    },
+    {
+        "name": "海友 - 北京首都机场海关南法信酒店",
+        "address_query": "海友北京首都机场海关南法信酒店",
+        "latitude": 40.127937,
+        "longitude": 116.618142,
+        "formatted_address": "北京市顺义区首都机场海关南法信"
+    },
+    {
+        "name": "海友 - 北京奥体鸟巢民族园酒店",
+        "address_query": "海友北京奥体鸟巢民族园酒店",
+        "latitude": 39.918541,
+        "longitude": 116.460137,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)鸟巢(北京环球金融中心)"
+    },
+    {
+        "name": "海友 - 北京黑庄户郎辛庄地铁站酒店",
+        "address_query": "海友北京黑庄户郎辛庄地铁站酒店",
+        "latitude": 39.856496,
+        "longitude": 116.569826,
+        "formatted_address": "北京市朝阳区黑庄户乡郎辛庄(地铁站)"
+    },
+    {
+        "name": "海友 - 北京望京中央美术学院酒店",
+        "address_query": "海友北京望京中央美术学院酒店",
+        "latitude": 39.983546,
+        "longitude": 116.463893,
+        "formatted_address": "北京市朝阳区望京中央美术学院"
+    },
+    {
+        "name": "海友 - 北京国展三元桥酒店",
+        "address_query": "海友北京国展三元桥酒店",
+        "latitude": 39.957974,
+        "longitude": 116.454276,
+        "formatted_address": "北京市朝阳区国展三元桥"
+    },
+    {
+        "name": "海友 - 北京鸟巢国家会议中心酒店",
+        "address_query": "海友北京鸟巢国家会议中心酒店",
+        "latitude": 39.918541,
+        "longitude": 116.460137,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)鸟巢(北京环球金融中心)"
+    },
+    {
+        "name": "你好 - 北京园博园杜家坎酒店",
+        "address_query": "北京园博园杜家坎酒店",
+        "latitude": 39.84031,
+        "longitude": 116.202204,
+        "formatted_address": "北京市丰台区北京园博园(西门)杜家坎"
+    },
+    {
+        "name": "全季 - 北京亦庄经济开发区酒店",
+        "address_query": "全季北京亦庄经济开发区酒店",
+        "latitude": 39.787992,
+        "longitude": 116.514631,
+        "formatted_address": "北京市大兴区亦庄经济开发区"
+    },
+    {
+        "name": "全季 - 北京昌平龙水路酒店",
+        "address_query": "全季北京昌平龙水路酒店",
+        "latitude": 40.213471,
+        "longitude": 116.261518,
+        "formatted_address": "北京市昌平区龙水路"
+    },
+    {
+        "name": "全季 - 北京大兴生物医药基地酒店",
+        "address_query": "全季北京大兴生物医药基地酒店",
+        "latitude": 39.68651,
+        "longitude": 116.321662,
+        "formatted_address": "北京市大兴区生物医药基地(地铁站)"
+    },
+    {
+        "name": "全季 - 北京南站角门东地铁站酒店",
+        "address_query": "全季北京南站角门东地铁站酒店",
+        "latitude": 39.845135,
+        "longitude": 116.385649,
+        "formatted_address": "北京市丰台区北京南站角门东(地铁站)"
+    },
+    {
+        "name": "全季 - 北京长阳地铁站酒店",
+        "address_query": "全季北京长阳地铁站酒店",
+        "latitude": 39.763871,
+        "longitude": 116.212692,
+        "formatted_address": "北京市房山区长阳(地铁站)"
+    },
+    {
+        "name": "全季 - 北京总部基地富丰桥地铁站酒店",
+        "address_query": "全季北京总部基地富丰桥地铁站酒店",
+        "latitude": 39.836228,
+        "longitude": 116.287023,
+        "formatted_address": "北京市丰台区丰台总部基地富丰桥(地铁站)"
+    },
+    {
+        "name": "全季 - 北京丰台南路地铁站酒店",
+        "address_query": "全季北京丰台南路地铁站酒店",
+        "latitude": 39.840752,
+        "longitude": 116.296595,
+        "formatted_address": "北京市丰台区丰台南路(地铁站)"
+    },
+    {
+        "name": "全季 - 北京木樨园地铁站酒店",
+        "address_query": "全季北京木樨园地铁站酒店",
+        "latitude": 39.859262,
+        "longitude": 116.399839,
+        "formatted_address": "北京市丰台区木樨园(地铁站)"
+    },
+    {
+        "name": "全季 - 北京大兴生物医药基地地铁站酒店",
+        "address_query": "全季北京大兴生物医药基地地铁站酒店",
+        "latitude": 39.68651,
+        "longitude": 116.321662,
+        "formatted_address": "北京市大兴区生物医药基地(地铁站)"
+    },
+    {
+        "name": "全季 - 北京大兴金星桥酒店",
+        "address_query": "全季北京大兴金星桥酒店",
+        "latitude": 39.763061,
+        "longitude": 116.342926,
+        "formatted_address": "北京市大兴区金星桥"
+    },
+    {
+        "name": "全季 - 北京大兴黄村西大街地铁站酒店",
+        "address_query": "全季北京大兴黄村西大街地铁站酒店",
+        "latitude": 39.731769,
+        "longitude": 116.332631,
+        "formatted_address": "北京市大兴区黄村西大街(地铁站)"
+    },
+    {
+        "name": "全季 - 北京大兴星光影视城酒店",
+        "address_query": "全季北京大兴星光影视城酒店",
+        "latitude": 39.726917,
+        "longitude": 116.341483,
+        "formatted_address": "北京市大兴区"
+    },
+    {
+        "name": "全季 - 北京大兴机场野生动物园酒店",
+        "address_query": "全季北京大兴机场野生动物园酒店",
+        "latitude": 39.497176,
+        "longitude": 116.32259,
+        "formatted_address": "北京市大兴区北京野生动物园(公交站)"
+    },
+    {
+        "name": "全季 - 北京北清路中关村环保园酒店",
+        "address_query": "全季北京北清路中关村环保园酒店",
+        "latitude": 40.223022,
+        "longitude": 116.21941,
+        "formatted_address": "北京市昌平区北京(简单民宿)"
+    },
+    {
+        "name": "全季 - 北京门头沟上岸地铁站酒店",
+        "address_query": "全季北京门头沟上岸地铁站酒店",
+        "latitude": 39.905138,
+        "longitude": 116.122225,
+        "formatted_address": "北京市门头沟区上岸(地铁站)"
+    },
+    {
+        "name": "全季 - 北京南站西铁营地铁站酒店",
+        "address_query": "全季北京南站西铁营地铁站酒店",
+        "latitude": 39.861358,
+        "longitude": 116.355953,
+        "formatted_address": "北京市丰台区北京南站西铁营(地铁站)"
+    },
+    {
+        "name": "全季 - 北京园博园酒店",
+        "address_query": "全季北京园博园酒店",
+        "latitude": 39.876665,
+        "longitude": 116.190595,
+        "formatted_address": "北京市丰台区北京园博园"
+    },
+    {
+        "name": "全季 - 北京亦庄科创一街酒店",
+        "address_query": "全季北京亦庄科创一街酒店",
+        "latitude": 39.81673,
+        "longitude": 116.524344,
+        "formatted_address": "北京市大兴区亦庄科创一街"
+    },
+    {
+        "name": "全季 - 北京门头沟四道桥地铁站酒店",
+        "address_query": "全季北京门头沟四道桥地铁站酒店",
+        "latitude": 39.91603,
+        "longitude": 116.13401,
+        "formatted_address": "北京市门头沟区四道桥(地铁站)"
+    },
+    {
+        "name": "全季 - 北京石景山苹果园地铁站酒店",
+        "address_query": "全季北京石景山苹果园地铁站酒店",
+        "latitude": 39.925789,
+        "longitude": 116.178401,
+        "formatted_address": "北京市石景山区苹果园(地铁站)"
+    },
+    {
+        "name": "全季 - 北京西红门新发地酒店",
+        "address_query": "全季北京西红门新发地酒店",
+        "latitude": 39.784595,
+        "longitude": 116.35236,
+        "formatted_address": "北京市大兴区西红门"
+    },
+    {
+        "name": "全季 - 北京石景山金安桥首钢园酒店",
+        "address_query": "全季北京石景山金安桥首钢园酒店",
+        "latitude": 39.915415,
+        "longitude": 116.155232,
+        "formatted_address": "北京市石景山区金安桥首钢园"
+    },
+    {
+        "name": "宜必思 - 北京天坛东门地铁站酒店",
+        "address_query": "宜必思北京天坛东门地铁站酒店",
+        "latitude": 39.882558,
+        "longitude": 116.420833,
+        "formatted_address": "北京市东城区天坛东门(地铁站)"
+    },
+    {
+        "name": "星程 - 北京上地清河高铁站酒店",
+        "address_query": "星程北京上地清河高铁站酒店",
+        "latitude": 40.040177,
+        "longitude": 116.342815,
+        "formatted_address": "北京市海淀区北京上地清河"
+    },
+    {
+        "name": "桔子酒店 - 北京光明桥酒店",
+        "address_query": "桔子酒店北京光明桥酒店",
+        "latitude": 39.884432,
+        "longitude": 116.445953,
+        "formatted_address": "北京市朝阳区光明桥"
+    },
+    {
+        "name": "桔子酒店 - 北京亦庄万源街地铁站酒店",
+        "address_query": "桔子酒店北京亦庄万源街地铁站酒店",
+        "latitude": 39.802921,
+        "longitude": 116.505446,
+        "formatted_address": "北京市大兴区亦庄万源街(地铁站)"
+    },
+    {
+        "name": "桔子酒店 - 北京大兴清源路地铁站酒店",
+        "address_query": "桔子酒店北京大兴清源路地铁站酒店",
+        "latitude": 39.742724,
+        "longitude": 116.332513,
+        "formatted_address": "北京市大兴区清源路(地铁站)"
+    },
+    {
+        "name": "桔子酒店 - 北京大兴生物医药基地酒店",
+        "address_query": "桔子酒店北京大兴生物医药基地酒店",
+        "latitude": 39.68651,
+        "longitude": 116.321662,
+        "formatted_address": "北京市大兴区生物医药基地(地铁站)"
+    },
+    {
+        "name": "桔子酒店 - 北京亦庄荣京西街酒店",
+        "address_query": "桔子酒店北京亦庄荣京西街酒店",
+        "latitude": 39.788864,
+        "longitude": 116.501433,
+        "formatted_address": "北京市大兴区亦庄荣京西街"
+    },
+    {
+        "name": "桔子酒店 - 北京旧宫酒店",
+        "address_query": "桔子酒店北京旧宫酒店",
+        "latitude": 39.808022,
+        "longitude": 116.446269,
+        "formatted_address": "北京市大兴区旧宫"
+    },
+    {
+        "name": "桔子酒店 - 北京大兴高米店北大医院酒店",
+        "address_query": "桔子酒店北京大兴高米店北大医院酒店",
+        "latitude": 39.764452,
+        "longitude": 116.334016,
+        "formatted_address": "北京市大兴区高米店镇"
+    },
+    {
+        "name": "桔子酒店 - 北京园博园杜家坎酒店",
+        "address_query": "桔子酒店北京园博园杜家坎酒店",
+        "latitude": 39.84031,
+        "longitude": 116.202204,
+        "formatted_address": "北京市丰台区北京园博园(西门)杜家坎"
+    },
+    {
+        "name": "桔子酒店 - 北京昌平未来科学城酒店",
+        "address_query": "桔子酒店北京昌平未来科学城酒店",
+        "latitude": 40.119713,
+        "longitude": 116.474708,
+        "formatted_address": "北京市昌平区未来科学城(建设中)"
+    },
+    {
+        "name": "桔子酒店 - 北京南站南广场酒店",
+        "address_query": "桔子酒店北京南站南广场酒店",
+        "latitude": 39.863663,
+        "longitude": 116.380415,
+        "formatted_address": "北京市丰台区北京南站南广场"
+    },
+    {
+        "name": "桔子酒店 - 北京首都经济贸易大学酒店",
+        "address_query": "桔子酒店北京首都经济贸易大学酒店",
+        "latitude": 39.841724,
+        "longitude": 116.317071,
+        "formatted_address": "北京市丰台区首都经济贸易大学"
+    },
+    {
+        "name": "桔子酒店 - 北京亦庄桥地铁站酒店",
+        "address_query": "桔子酒店北京亦庄桥地铁站酒店",
+        "latitude": 39.803011,
+        "longitude": 116.480307,
+        "formatted_address": "北京市大兴区亦庄桥(地铁站)"
+    },
+    {
+        "name": "桔子酒店 - 北京大兴黄村西大街地铁站酒店",
+        "address_query": "桔子酒店北京大兴黄村西大街地铁站酒店",
+        "latitude": 39.731769,
+        "longitude": 116.332631,
+        "formatted_address": "北京市大兴区黄村西大街(地铁站)"
+    },
+    {
+        "name": "桔子酒店 - 北京南站木樨园酒店",
+        "address_query": "桔子酒店北京南站木樨园酒店",
+        "latitude": 39.855799,
+        "longitude": 116.40481,
+        "formatted_address": "北京市丰台区北京南站木樨园"
+    },
+    {
+        "name": "桔子酒店 - 北京昌平地铁站科技园酒店",
+        "address_query": "桔子酒店北京昌平地铁站科技园酒店",
+        "latitude": 40.22055,
+        "longitude": 116.23359,
+        "formatted_address": "北京市昌平区北京(简单民宿)昌平(地铁站)"
+    },
+    {
+        "name": "桔子酒店 - 北京总部基地科技园酒店",
+        "address_query": "桔子酒店北京总部基地科技园酒店",
+        "latitude": 39.829127,
+        "longitude": 116.289084,
+        "formatted_address": "北京市丰台区丰台总部基地"
+    },
+    {
+        "name": "桔子酒店 - 北京大兴生物医药基地龙湖天街酒店",
+        "address_query": "桔子酒店北京大兴生物医药基地龙湖天街酒店",
+        "latitude": 39.685999,
+        "longitude": 116.320089,
+        "formatted_address": "北京市大兴区北京大兴生物医药基地龙湖天街(8号门)"
+    },
+    {
+        "name": "桔子酒店 - 北京北清路中关村环保园酒店",
+        "address_query": "桔子酒店北京北清路中关村环保园酒店",
+        "latitude": 40.223022,
+        "longitude": 116.21941,
+        "formatted_address": "北京市昌平区北京(简单民宿)"
+    },
+    {
+        "name": "桔子酒店 - 北京石景山大悦城首钢园酒店",
+        "address_query": "桔子酒店北京石景山大悦城首钢园酒店",
+        "latitude": 39.915415,
+        "longitude": 116.155232,
+        "formatted_address": "北京市石景山区首钢园"
+    },
+    {
+        "name": "桔子酒店 - 北京园博园酒店",
+        "address_query": "桔子酒店北京园博园酒店",
+        "latitude": 39.876665,
+        "longitude": 116.190595,
+        "formatted_address": "北京市丰台区北京园博园"
+    },
+    {
+        "name": "桔子酒店 - 北京房山长阳地铁站酒店",
+        "address_query": "桔子酒店北京房山长阳地铁站酒店",
+        "latitude": 39.763871,
+        "longitude": 116.212692,
+        "formatted_address": "北京市房山区长阳(地铁站)"
+    },
+    {
+        "name": "桔子酒店 - 北京石景山八角游乐园酒店",
+        "address_query": "桔子酒店北京石景山八角游乐园酒店",
+        "latitude": 39.910175,
+        "longitude": 116.205795,
+        "formatted_address": "北京市石景山区北京·石景山八角游乐园"
+    },
+    {
+        "name": "汉庭 - 北京站地铁站酒店",
+        "address_query": "汉庭北京站地铁站酒店",
+        "latitude": 39.904983,
+        "longitude": 116.427287,
+        "formatted_address": "北京市东城区北京站(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京五棵松体育馆万达广场酒店",
+        "address_query": "汉庭北京五棵松体育馆万达广场酒店",
+        "latitude": 39.908108,
+        "longitude": 116.27568,
+        "formatted_address": "北京市海淀区五棵松"
+    },
+    {
+        "name": "汉庭 - 北京石景山万达台湾街酒店",
+        "address_query": "汉庭北京石景山万达台湾街酒店",
+        "latitude": 39.904302,
+        "longitude": 116.23815,
+        "formatted_address": "北京市石景山区北京·石景山北京台湾街"
+    },
+    {
+        "name": "汉庭 - 北京石景山古城地铁站酒店",
+        "address_query": "汉庭北京石景山古城地铁站酒店",
+        "latitude": 39.90745,
+        "longitude": 116.190337,
+        "formatted_address": "北京市石景山区古城(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京西直门酒店",
+        "address_query": "汉庭北京西直门酒店",
+        "latitude": 39.91861,
+        "longitude": 116.45971,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)西直门(北京环球金融中心)"
+    },
+    {
+        "name": "汉庭 - 北京石景山万达酒店",
+        "address_query": "汉庭北京石景山万达酒店",
+        "latitude": 39.906304,
+        "longitude": 116.223015,
+        "formatted_address": "北京市石景山区"
+    },
+    {
+        "name": "汉庭 - 北京广安门酒店",
+        "address_query": "汉庭北京广安门酒店",
+        "latitude": 39.918682,
+        "longitude": 116.459435,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)广安门(北京环球金融中心)"
+    },
+    {
+        "name": "汉庭 - 北京南站白纸坊桥酒店",
+        "address_query": "汉庭北京南站白纸坊桥酒店",
+        "latitude": 39.877614,
+        "longitude": 116.349152,
+        "formatted_address": "北京市西城区白纸坊桥"
+    },
+    {
+        "name": "汉庭 - 北京牛街地铁站酒店",
+        "address_query": "汉庭北京牛街地铁站酒店",
+        "latitude": 39.890719,
+        "longitude": 116.363475,
+        "formatted_address": "北京市西城区牛街(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京西站酒店",
+        "address_query": "汉庭北京西站酒店",
+        "latitude": 39.894912,
+        "longitude": 116.322033,
+        "formatted_address": "北京市丰台区北京西站"
+    },
+    {
+        "name": "汉庭 - 北京南站酒店",
+        "address_query": "汉庭北京南站酒店",
+        "latitude": 39.867679,
+        "longitude": 116.378059,
+        "formatted_address": "北京市丰台区北京南站(公交站)"
+    },
+    {
+        "name": "汉庭 - 北京总部基地酒店",
+        "address_query": "汉庭北京总部基地酒店",
+        "latitude": 39.829127,
+        "longitude": 116.289084,
+        "formatted_address": "北京市丰台区丰台总部基地"
+    },
+    {
+        "name": "汉庭 - 北京丽泽商务区丰益桥酒店",
+        "address_query": "汉庭北京丽泽商务区丰益桥酒店",
+        "latitude": 39.857267,
+        "longitude": 116.315069,
+        "formatted_address": "北京市丰台区汉庭北京丽泽商务区丰益桥酒店"
+    },
+    {
+        "name": "汉庭 - 北京宋家庄地铁站酒店",
+        "address_query": "汉庭北京宋家庄地铁站酒店",
+        "latitude": 39.845849,
+        "longitude": 116.428368,
+        "formatted_address": "北京市丰台区宋家庄(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京南站公益东桥酒店",
+        "address_query": "汉庭北京南站公益东桥酒店",
+        "latitude": 39.832104,
+        "longitude": 116.388562,
+        "formatted_address": "北京市丰台区北京南站公益东桥"
+    },
+    {
+        "name": "汉庭 - 北京北清路永丰科技园酒店",
+        "address_query": "汉庭北京北清路永丰科技园酒店",
+        "latitude": 40.063105,
+        "longitude": 116.218281,
+        "formatted_address": "北京市海淀区北清路永丰乡"
+    },
+    {
+        "name": "汉庭 - 北京大兴新城金星桥酒店",
+        "address_query": "汉庭北京大兴新城金星桥酒店",
+        "latitude": 39.763061,
+        "longitude": 116.342926,
+        "formatted_address": "北京市大兴区大兴新城金星桥"
+    },
+    {
+        "name": "汉庭 - 北京大兴枣园地铁站酒店",
+        "address_query": "汉庭北京大兴枣园地铁站酒店",
+        "latitude": 39.753458,
+        "longitude": 116.332204,
+        "formatted_address": "北京市大兴区枣园(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京大兴采育酒店",
+        "address_query": "汉庭北京大兴采育酒店",
+        "latitude": 39.648595,
+        "longitude": 116.659012,
+        "formatted_address": "北京市大兴区采育镇"
+    },
+    {
+        "name": "汉庭 - 北京房山龙湖天街酒店",
+        "address_query": "汉庭北京房山龙湖天街酒店",
+        "latitude": 39.745524,
+        "longitude": 116.14067,
+        "formatted_address": "北京市房山区北京天街"
+    },
+    {
+        "name": "汉庭 - 北京南站南广场酒店",
+        "address_query": "汉庭北京南站南广场酒店",
+        "latitude": 39.863663,
+        "longitude": 116.380415,
+        "formatted_address": "北京市丰台区北京南站南广场"
+    },
+    {
+        "name": "汉庭 - 北京昌平沙河巩华城酒店",
+        "address_query": "汉庭北京昌平沙河巩华城酒店",
+        "latitude": 40.1309,
+        "longitude": 116.293979,
+        "formatted_address": "北京市昌平区沙河巩华城(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京丽泽商务区酒店",
+        "address_query": "汉庭北京丽泽商务区酒店",
+        "latitude": 39.8643,
+        "longitude": 116.321931,
+        "formatted_address": "北京市丰台区丽泽商务区"
+    },
+    {
+        "name": "汉庭 - 北京大兴黄村清源北路酒店",
+        "address_query": "汉庭北京大兴黄村清源北路酒店",
+        "latitude": 39.74627,
+        "longitude": 116.333048,
+        "formatted_address": "北京市大兴区黄村清源北路"
+    },
+    {
+        "name": "汉庭 - 北京天坛酒店",
+        "address_query": "汉庭北京天坛酒店",
+        "latitude": 39.875986,
+        "longitude": 116.403661,
+        "formatted_address": "北京市东城区北京天坛"
+    },
+    {
+        "name": "汉庭 - 北京雍和宫和平里地铁站酒店",
+        "address_query": "汉庭北京雍和宫和平里地铁站酒店",
+        "latitude": 39.959266,
+        "longitude": 116.421256,
+        "formatted_address": "北京市东城区雍和宫和平里"
+    },
+    {
+        "name": "汉庭 - 北京南站洋桥酒店",
+        "address_query": "汉庭北京南站洋桥酒店",
+        "latitude": 39.852592,
+        "longitude": 116.387281,
+        "formatted_address": "北京市丰台区北京南站洋桥"
+    },
+    {
+        "name": "汉庭 - 北京火箭万源五福堂地铁站酒店",
+        "address_query": "汉庭北京火箭万源五福堂地铁站酒店",
+        "latitude": 39.799287,
+        "longitude": 116.418627,
+        "formatted_address": "北京市丰台区火箭万源(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京黄村西大街人民医院酒店",
+        "address_query": "汉庭北京黄村西大街人民医院酒店",
+        "latitude": 39.731733,
+        "longitude": 116.330737,
+        "formatted_address": "北京市大兴区黄村西大街"
+    },
+    {
+        "name": "汉庭 - 北京南站木樨园酒店",
+        "address_query": "汉庭北京南站木樨园酒店",
+        "latitude": 39.855799,
+        "longitude": 116.40481,
+        "formatted_address": "北京市丰台区北京南站木樨园"
+    },
+    {
+        "name": "汉庭 - 北京南站中心酒店",
+        "address_query": "汉庭北京南站中心酒店",
+        "latitude": 39.867679,
+        "longitude": 116.378059,
+        "formatted_address": "北京市丰台区北京南站(公交站)"
+    },
+    {
+        "name": "汉庭 - 北京回龙观地铁站酒店",
+        "address_query": "汉庭北京回龙观地铁站酒店",
+        "latitude": 40.0708,
+        "longitude": 116.336116,
+        "formatted_address": "北京市昌平区回龙观(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京总部基地世界公园店",
+        "address_query": "汉庭北京总部基地世界公园店",
+        "latitude": 39.813922,
+        "longitude": 116.290319,
+        "formatted_address": "北京市丰台区丰台总部基地世界公园(东北门)"
+    },
+    {
+        "name": "汉庭 - 北京万丰路银座和谐广场酒店",
+        "address_query": "汉庭北京万丰路银座和谐广场酒店",
+        "latitude": 39.882318,
+        "longitude": 116.297342,
+        "formatted_address": "北京市丰台区北京万丰路银座和谐广场"
+    },
+    {
+        "name": "汉庭 - 北京西站丽泽商务区酒店",
+        "address_query": "汉庭北京西站丽泽商务区酒店",
+        "latitude": 39.8643,
+        "longitude": 116.321931,
+        "formatted_address": "北京市丰台区北京西站丽泽商务区"
+    },
+    {
+        "name": "汉庭 - 北京南站北广场酒店",
+        "address_query": "汉庭北京南站北广场酒店",
+        "latitude": 39.866551,
+        "longitude": 116.377124,
+        "formatted_address": "北京市丰台区北京南站北广场"
+    },
+    {
+        "name": "汉庭 - 北京回龙观酒店",
+        "address_query": "汉庭北京回龙观酒店",
+        "latitude": 40.066477,
+        "longitude": 116.356477,
+        "formatted_address": "北京市昌平区北京回龙观酒店"
+    },
+    {
+        "name": "汉庭 - 北京西站六里桥东地铁站酒店",
+        "address_query": "汉庭北京西站六里桥东地铁站酒店",
+        "latitude": 39.887125,
+        "longitude": 116.315024,
+        "formatted_address": "北京市丰台区北京西站六里桥东(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京西站南广场酒店",
+        "address_query": "汉庭北京西站南广场酒店",
+        "latitude": 39.892952,
+        "longitude": 116.323751,
+        "formatted_address": "北京市丰台区北京西站南广场"
+    },
+    {
+        "name": "汉庭 - 北京西站白云路酒店",
+        "address_query": "汉庭北京西站白云路酒店",
+        "latitude": 39.894912,
+        "longitude": 116.322033,
+        "formatted_address": "北京市丰台区北京西站"
+    },
+    {
+        "name": "汉庭 - 北京回龙观华北电力大学酒店",
+        "address_query": "汉庭北京回龙观华北电力大学酒店",
+        "latitude": 40.089821,
+        "longitude": 116.310446,
+        "formatted_address": "北京市昌平区回龙观华北电力大学"
+    },
+    {
+        "name": "汉庭 - 北京石景山苹果园地铁站酒店",
+        "address_query": "汉庭北京石景山苹果园地铁站酒店",
+        "latitude": 39.925789,
+        "longitude": 116.178401,
+        "formatted_address": "北京市石景山区苹果园(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京五棵松玉泉路酒店",
+        "address_query": "汉庭北京五棵松玉泉路酒店",
+        "latitude": 39.913022,
+        "longitude": 116.252778,
+        "formatted_address": "北京市海淀区五棵松玉泉路"
+    },
+    {
+        "name": "汉庭 - 北京石景山大悦城酒店",
+        "address_query": "汉庭北京石景山大悦城酒店",
+        "latitude": 39.906304,
+        "longitude": 116.223015,
+        "formatted_address": "北京市石景山区"
+    },
+    {
+        "name": "汉庭 - 北京园博园杜家坎酒店",
+        "address_query": "汉庭北京园博园杜家坎酒店",
+        "latitude": 39.84031,
+        "longitude": 116.202204,
+        "formatted_address": "北京市丰台区北京园博园(西门)杜家坎"
+    },
+    {
+        "name": "汉庭 - 北京万丰路七里庄地铁站酒店",
+        "address_query": "汉庭北京万丰路七里庄地铁站酒店",
+        "latitude": 39.866981,
+        "longitude": 116.294293,
+        "formatted_address": "北京市丰台区北京万丰路七里庄(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京崇文门天坛北门酒店",
+        "address_query": "汉庭北京崇文门天坛北门酒店",
+        "latitude": 39.890495,
+        "longitude": 116.412757,
+        "formatted_address": "北京市东城区崇文门天坛"
+    },
+    {
+        "name": "汉庭 - 北京大兴天宫院生物医药基地酒店",
+        "address_query": "汉庭北京大兴天宫院生物医药基地酒店",
+        "latitude": 39.68651,
+        "longitude": 116.321662,
+        "formatted_address": "北京市大兴区天宫院生物医药基地(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京大兴生物医药基地地铁站酒店",
+        "address_query": "汉庭北京大兴生物医药基地地铁站酒店",
+        "latitude": 39.68651,
+        "longitude": 116.321662,
+        "formatted_address": "北京市大兴区生物医药基地(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京交通大学动物园酒店",
+        "address_query": "汉庭北京交通大学动物园酒店",
+        "latitude": 39.952311,
+        "longitude": 116.342757,
+        "formatted_address": "北京市海淀区北京交通大学"
+    },
+    {
+        "name": "汉庭 - 北京北清路中关村环保园酒店",
+        "address_query": "汉庭北京北清路中关村环保园酒店",
+        "latitude": 40.223022,
+        "longitude": 116.21941,
+        "formatted_address": "北京市昌平区北京(简单民宿)"
+    },
+    {
+        "name": "汉庭 - 北京亦庄创意生活广场文化园酒店",
+        "address_query": "汉庭北京亦庄创意生活广场文化园酒店",
+        "latitude": 40.103783,
+        "longitude": 116.414384,
+        "formatted_address": "北京市昌平区生活广场"
+    },
+    {
+        "name": "汉庭 - 北京石景山五里坨首钢园酒店",
+        "address_query": "汉庭北京石景山五里坨首钢园酒店",
+        "latitude": 39.915415,
+        "longitude": 116.155232,
+        "formatted_address": "北京市石景山区首钢园"
+    },
+    {
+        "name": "汉庭 - 北京门头沟上岸地铁站酒店",
+        "address_query": "汉庭北京门头沟上岸地铁站酒店",
+        "latitude": 39.905138,
+        "longitude": 116.122225,
+        "formatted_address": "北京市门头沟区上岸(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京回龙观西大街酒店",
+        "address_query": "汉庭北京回龙观西大街酒店",
+        "latitude": 40.223022,
+        "longitude": 116.21941,
+        "formatted_address": "北京市昌平区北京(简单民宿)"
+    },
+    {
+        "name": "汉庭 - 北京火箭万源地铁站酒店",
+        "address_query": "汉庭北京火箭万源地铁站酒店",
+        "latitude": 39.799287,
+        "longitude": 116.418627,
+        "formatted_address": "北京市丰台区火箭万源(地铁站)"
+    },
+    {
+        "name": "汉庭 - 北京岳各庄桥酒店",
+        "address_query": "汉庭北京岳各庄桥酒店",
+        "latitude": 39.921425,
+        "longitude": 116.439075,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)"
+    },
+    {
+        "name": "汉庭 - 北京大兴国际机场航站楼酒店",
+        "address_query": "汉庭北京大兴国际机场航站楼酒店",
+        "latitude": 39.510561,
+        "longitude": 116.429172,
+        "formatted_address": "北京市大兴区北京大兴国际机场"
+    },
+    {
+        "name": "汉庭 - 北京广安门达官营地铁站酒店",
+        "address_query": "汉庭北京广安门达官营地铁站酒店",
+        "latitude": 39.918682,
+        "longitude": 116.459435,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)广安门(北京环球金融中心)"
+    },
+    {
+        "name": "汉庭 - 北京房山长阳航天城电子科技园酒店",
+        "address_query": "汉庭北京房山长阳航天城电子科技园酒店",
+        "latitude": 39.727062,
+        "longitude": 116.192348,
+        "formatted_address": "北京市房山区长阳航天城电子科技园"
+    },
+    {
+        "name": "汉庭 - 北京回龙观积水潭医院酒店",
+        "address_query": "汉庭北京回龙观积水潭医院酒店",
+        "latitude": 40.065282,
+        "longitude": 116.302891,
+        "formatted_address": "北京市昌平区回龙观北京积水潭医院(新龙泽院区)"
+    },
+    {
+        "name": "汉庭 - 北京定慧桥五路居地铁站酒店",
+        "address_query": "汉庭北京定慧桥五路居地铁站酒店",
+        "latitude": 39.9347,
+        "longitude": 116.278606,
+        "formatted_address": "北京市海淀区定慧桥五路居"
+    },
+    {
+        "name": "汉庭 - 北京上地中关村软件园酒店",
+        "address_query": "汉庭北京上地中关村软件园酒店",
+        "latitude": 40.047665,
+        "longitude": 116.292904,
+        "formatted_address": "北京市海淀区北京上地中关村软件园"
+    },
+    {
+        "name": "汉庭 - 北京牡丹园北医三院酒店",
+        "address_query": "汉庭北京牡丹园北医三院酒店",
+        "latitude": 39.98203,
+        "longitude": 116.355888,
+        "formatted_address": "北京市海淀区牡丹园北医三院"
+    },
+    {
+        "name": "汉庭 - 北京石景山中关村科技园酒店",
+        "address_query": "汉庭北京石景山中关村科技园酒店",
+        "latitude": 39.934714,
+        "longitude": 116.191512,
+        "formatted_address": "北京市石景山区中关村科技园"
+    },
+    {
+        "name": "汉庭 - 北京延庆万达广场酒店",
+        "address_query": "汉庭北京延庆万达广场酒店",
+        "latitude": 40.474098,
+        "longitude": 115.984571,
+        "formatted_address": "北京市延庆区万达广场(北京延庆店)"
+    },
+    {
+        "name": "汉庭 - 北京门头沟城子大街西山天璟酒店",
+        "address_query": "汉庭北京门头沟城子大街西山天璟酒店",
+        "latitude": 39.949523,
+        "longitude": 116.101349,
+        "formatted_address": "北京市门头沟区门头沟城子大街西山天璟"
+    },
+    {
+        "name": "汉庭 - 北京邮电大学西直门酒店",
+        "address_query": "汉庭北京邮电大学西直门酒店",
+        "latitude": 39.961554,
+        "longitude": 116.358104,
+        "formatted_address": "北京市海淀区北京邮电大学(海淀校区)"
+    },
+    {
+        "name": "汉庭 - 北京南站右安门酒店",
+        "address_query": "汉庭北京南站右安门酒店",
+        "latitude": 39.867739,
+        "longitude": 116.367049,
+        "formatted_address": "北京市丰台区北京南站右安门"
+    },
+    {
+        "name": "汉庭优佳 - 北京中关村人民大学酒店",
+        "address_query": "汉庭优佳北京中关村人民大学酒店",
+        "latitude": 39.97047,
+        "longitude": 116.319748,
+        "formatted_address": "北京市海淀区中关村人民大学(公交站)"
+    },
+    {
+        "name": "汉庭优佳 - 北京大兴金星桥星光影视城酒店",
+        "address_query": "汉庭优佳北京大兴金星桥星光影视城酒店",
+        "latitude": 39.762215,
+        "longitude": 116.359235,
+        "formatted_address": "北京市大兴区汉庭优佳北京大兴金星桥星光影视城酒店"
+    },
+    {
+        "name": "汉庭优佳 - 北京石景山首钢园酒店",
+        "address_query": "汉庭优佳北京石景山首钢园酒店",
+        "latitude": 39.856753,
+        "longitude": 116.313492,
+        "formatted_address": "北京市丰台区汉庭优佳(北京丽泽商务区店)"
+    },
+    {
+        "name": "汉庭优佳 - 北京总部基地富丰桥地铁站酒店",
+        "address_query": "汉庭优佳北京总部基地富丰桥地铁站酒店",
+        "latitude": 39.835977,
+        "longitude": 116.287254,
+        "formatted_address": "北京市丰台区汉庭优佳(北京丽泽商务区店)丰台总部基地富丰桥"
+    },
+    {
+        "name": "汉庭优佳 - 北京永丰科技园酒店",
+        "address_query": "汉庭优佳北京永丰科技园酒店",
+        "latitude": 39.856753,
+        "longitude": 116.313492,
+        "formatted_address": "北京市丰台区汉庭优佳(北京丽泽商务区店)"
+    },
+    {
+        "name": "汉庭优佳 - 北京动物园展览馆酒店",
+        "address_query": "汉庭优佳北京动物园展览馆酒店",
+        "latitude": 39.942105,
+        "longitude": 116.336701,
+        "formatted_address": "北京市西城区北京动物园"
+    },
+    {
+        "name": "海友 - 北京同仁医院崇文门地铁站酒店",
+        "address_query": "海友北京同仁医院崇文门地铁站酒店",
+        "latitude": 39.918971,
+        "longitude": 116.459791,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)崇文门(北京环球金融中心)"
+    },
+    {
+        "name": "海友 - 北京交通大学酒店",
+        "address_query": "海友北京交通大学酒店",
+        "latitude": 39.952311,
+        "longitude": 116.342757,
+        "formatted_address": "北京市海淀区北京交通大学"
+    },
+    {
+        "name": "海友 - 北京蓟门桥政法大学酒店",
+        "address_query": "海友北京蓟门桥政法大学酒店",
+        "latitude": 39.967758,
+        "longitude": 116.354029,
+        "formatted_address": "北京市海淀区蓟门桥"
+    },
+    {
+        "name": "海友 - 北京明光桥酒店",
+        "address_query": "海友北京明光桥酒店",
+        "latitude": 39.958078,
+        "longitude": 116.35476,
+        "formatted_address": "北京市海淀区明光桥"
+    },
+    {
+        "name": "海友 - 北京中央财经大学酒店",
+        "address_query": "海友北京中央财经大学酒店",
+        "latitude": 39.959488,
+        "longitude": 116.342365,
+        "formatted_address": "北京市海淀区中央财经大学"
+    },
+    {
+        "name": "海友 - 北京上地安宁庄酒店",
+        "address_query": "海友北京上地安宁庄酒店",
+        "latitude": 40.041672,
+        "longitude": 116.318861,
+        "formatted_address": "北京市海淀区北京上地安宁庄"
+    },
+    {
+        "name": "海友良品 - 北京中关村学院桥地铁站酒店",
+        "address_query": "海友良品北京中关村学院桥地铁站酒店",
+        "latitude": 39.988206,
+        "longitude": 116.353438,
+        "formatted_address": "北京市海淀区中关村学院桥(地铁站)"
+    },
+    {
+        "name": "海友 - 北京大兴龙湖天街生物基地地铁站酒店",
+        "address_query": "海友北京大兴龙湖天街生物基地地铁站酒店",
+        "latitude": 39.685999,
+        "longitude": 116.320089,
+        "formatted_address": "北京市大兴区龙湖天街(8号门)"
+    },
+    {
+        "name": "海友 - 北京天坛东门酒店",
+        "address_query": "海友北京天坛东门酒店",
+        "latitude": 39.882558,
+        "longitude": 116.420833,
+        "formatted_address": "北京市东城区天坛东门(地铁站)"
+    },
+    {
+        "name": "海友 - 北京五棵松万寿路地铁站酒店",
+        "address_query": "海友北京五棵松万寿路地铁站酒店",
+        "latitude": 39.907474,
+        "longitude": 116.294765,
+        "formatted_address": "北京市海淀区五棵松万寿路(地铁站)"
+    },
+    {
+        "name": "海友 - 北京西站北广场酒店",
+        "address_query": "海友北京西站北广场酒店",
+        "latitude": 39.896497,
+        "longitude": 116.321238,
+        "formatted_address": "北京市丰台区北京西站北广场"
+    },
+    {
+        "name": "海友 - 北京朝阳门陆军总医院酒店(升级中)",
+        "address_query": "海友北京朝阳门陆军总医院酒店",
+        "latitude": 39.924487,
+        "longitude": 116.434508,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)朝阳门(地铁站)"
+    },
+    {
+        "name": "海友 - 北京五棵松体育馆酒店",
+        "address_query": "海友北京五棵松体育馆酒店",
+        "latitude": 39.908108,
+        "longitude": 116.27568,
+        "formatted_address": "北京市海淀区五棵松"
+    },
+    {
+        "name": "海友 - 北京中关村人民大学地铁站酒店",
+        "address_query": "海友北京中关村人民大学地铁站酒店",
+        "latitude": 39.966934,
+        "longitude": 116.321371,
+        "formatted_address": "北京市海淀区中关村人民大学(地铁站)"
+    },
+    {
+        "name": "海友 - 北京蒲黄榆地铁站酒店",
+        "address_query": "海友北京蒲黄榆地铁站酒店",
+        "latitude": 39.865584,
+        "longitude": 116.423087,
+        "formatted_address": "北京市丰台区蒲黄榆(地铁站)"
+    },
+    {
+        "name": "海友 - 北京师范大学积水潭酒店",
+        "address_query": "海友北京师范大学积水潭酒店",
+        "latitude": 39.942643,
+        "longitude": 116.375059,
+        "formatted_address": "北京市西城区积水潭"
+    },
+    {
+        "name": "海友 - 北京牛街地铁站酒店",
+        "address_query": "海友北京牛街地铁站酒店",
+        "latitude": 39.890719,
+        "longitude": 116.363475,
+        "formatted_address": "北京市西城区牛街(地铁站)"
+    },
+    {
+        "name": "海友 - 北京交通大学西门酒店",
+        "address_query": "海友北京交通大学西门酒店",
+        "latitude": 39.951326,
+        "longitude": 116.336871,
+        "formatted_address": "北京市海淀区北京交通大学(西门)"
+    },
+    {
+        "name": "海友 - 北京大兴生物医药基地酒店",
+        "address_query": "海友北京大兴生物医药基地酒店",
+        "latitude": 39.68651,
+        "longitude": 116.321662,
+        "formatted_address": "北京市大兴区生物医药基地(地铁站)"
+    },
+    {
+        "name": "海友 - 北京大兴黄村火车站大悦城酒店",
+        "address_query": "海友北京大兴黄村火车站大悦城酒店",
+        "latitude": 39.722431,
+        "longitude": 116.333559,
+        "formatted_address": "北京市大兴区黄村火车站"
+    },
+    {
+        "name": "海友 - 北京大兴枣园地铁站酒店",
+        "address_query": "海友北京大兴枣园地铁站酒店",
+        "latitude": 39.753458,
+        "longitude": 116.332204,
+        "formatted_address": "北京市大兴区枣园(地铁站)"
+    },
+    {
+        "name": "海友 - 北京西直门交通大学酒店",
+        "address_query": "海友北京西直门交通大学酒店",
+        "latitude": 39.91861,
+        "longitude": 116.45971,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)西直门(北京环球金融中心)"
+    },
+    {
+        "name": "海友 - 北京西三旗东升科技园酒店",
+        "address_query": "海友北京西三旗东升科技园酒店",
+        "latitude": 40.036476,
+        "longitude": 116.370873,
+        "formatted_address": "北京市海淀区西三旗东升街道"
+    },
+    {
+        "name": "海友 - 北京回龙观霍营地铁站酒店",
+        "address_query": "海友北京回龙观霍营地铁站酒店",
+        "latitude": 40.071857,
+        "longitude": 116.360286,
+        "formatted_address": "北京市昌平区回龙观霍营(地铁站)"
+    },
+    {
+        "name": "海友 - 北京石景山苹果园地铁站酒店",
+        "address_query": "海友北京石景山苹果园地铁站酒店",
+        "latitude": 39.925789,
+        "longitude": 116.178401,
+        "formatted_address": "北京市石景山区苹果园(地铁站)"
+    },
+    {
+        "name": "海友 - 北京石景山大悦城酒店",
+        "address_query": "海友北京石景山大悦城酒店",
+        "latitude": 39.906304,
+        "longitude": 116.223015,
+        "formatted_address": "北京市石景山区"
+    },
+    {
+        "name": "海友 - 北京中关村环保园稻香湖地铁站酒店",
+        "address_query": "海友北京中关村环保园稻香湖地铁站酒店",
+        "latitude": 40.08943,
+        "longitude": 116.181382,
+        "formatted_address": "北京市海淀区中关村街道稻香湖"
+    },
+    {
+        "name": "海友 - 北京石景山鲁谷万达广场酒店",
+        "address_query": "海友北京石景山鲁谷万达广场酒店",
+        "latitude": 39.905987,
+        "longitude": 116.224495,
+        "formatted_address": "北京市石景山区北京·石景山鲁谷万达广场(西1门)"
+    },
+    {
+        "name": "海友 - 北京西直门地铁站酒店",
+        "address_query": "海友北京西直门地铁站酒店",
+        "latitude": 39.91861,
+        "longitude": 116.45971,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)西直门(北京环球金融中心)"
+    },
+    {
+        "name": "海友 - 北京回龙观万科天空之城酒店",
+        "address_query": "海友北京回龙观万科天空之城酒店",
+        "latitude": 40.081507,
+        "longitude": 116.306851,
+        "formatted_address": "北京市昌平区海友北京回龙观万科天空之城酒店"
+    },
+    {
+        "name": "海友 - 北京中关村苏州桥酒店",
+        "address_query": "海友北京中关村苏州桥酒店",
+        "latitude": 39.963601,
+        "longitude": 116.305961,
+        "formatted_address": "北京市海淀区中关村苏州桥"
+    },
+    {
+        "name": "美仑 - 北京通州环球度假区美仑酒店",
+        "address_query": "北京通州环球度假区美仑酒店",
+        "latitude": 39.877731,
+        "longitude": 116.667637,
+        "formatted_address": "北京市通州区北京通州环球度假区美仑酒店"
+    },
+    {
+        "name": "美仑 - 北京奥体中心鸟巢美仑酒店",
+        "address_query": "北京奥体中心鸟巢美仑酒店",
+        "latitude": 39.987435,
+        "longitude": 116.424472,
+        "formatted_address": "北京市朝阳区北京奥体中心鸟巢美仑酒店"
+    },
+    {
+        "name": "美仑 - 北京回龙观东大街美仑酒店",
+        "address_query": "北京回龙观东大街美仑酒店",
+        "latitude": 40.081171,
+        "longitude": 116.36331,
+        "formatted_address": "北京市昌平区回龙观东大街"
+    },
+    {
+        "name": "美仑 - 北京首都机场新国展美仑酒店",
+        "address_query": "北京首都机场新国展美仑酒店",
+        "latitude": 40.071186,
+        "longitude": 116.561844,
+        "formatted_address": "北京市顺义区北京首都机场新国展美仑酒店"
+    },
+    {
+        "name": "CitiGO - 北京后海南锣鼓巷CitiGO欢阁酒店",
+        "address_query": "北京后海南锣鼓巷CitiGO欢阁酒店",
+        "latitude": 39.933847,
+        "longitude": 116.402246,
+        "formatted_address": "北京市东城区北京后海南锣鼓巷CitiGO欢阁酒店"
+    },
+    {
+        "name": "CitiGO - 北京上地清河高铁站CitiGO欢阁酒店",
+        "address_query": "北京上地清河高铁站CitiGO欢阁酒店",
+        "latitude": 40.040193,
+        "longitude": 116.307761,
+        "formatted_address": "北京市海淀区北京上地清河高铁站CitiGO欢阁酒店"
+    },
+    {
+        "name": "CitiGO - 北京三里屯太古里CitiGO欢阁酒店",
+        "address_query": "北京三里屯太古里CitiGO欢阁酒店",
+        "latitude": 39.937505,
+        "longitude": 116.451084,
+        "formatted_address": "北京市朝阳区北京三里屯太古里CitiGO欢阁酒店"
+    },
+    {
+        "name": "CitiGO - 北京前门大街CitiGO欢阁酒店",
+        "address_query": "北京前门大街CitiGO欢阁酒店",
+        "latitude": 39.892537,
+        "longitude": 116.398524,
+        "formatted_address": "北京市东城区北京前门大街CitiGO欢阁酒店"
+    },
+    {
+        "name": "漫心 - 北京广渠门漫心酒店",
+        "address_query": "北京广渠门漫心酒店",
+        "latitude": 39.892283,
+        "longitude": 116.449373,
+        "formatted_address": "北京市东城区北京广渠门漫心酒店"
+    },
+    {
+        "name": "漫心 - 北京朝阳路大悦城漫心酒店",
+        "address_query": "北京朝阳路大悦城漫心酒店",
+        "latitude": 39.916209,
+        "longitude": 116.527361,
+        "formatted_address": "北京市朝阳区北京朝阳路大悦城漫心酒店"
+    },
+    {
+        "name": "漫心 - 北京秀水湖温泉漫心府中",
+        "address_query": "北京秀水湖温泉漫心府中",
+        "latitude": 40.505091,
+        "longitude": 115.820744,
+        "formatted_address": "北京市延庆区温泉"
+    },
+    {
+        "name": "漫心 - 北京回龙观北七家漫心酒店",
+        "address_query": "北京回龙观北七家漫心酒店",
+        "latitude": 40.099305,
+        "longitude": 116.366402,
+        "formatted_address": "北京市昌平区北京回龙观北七家漫心酒店"
+    },
+    {
+        "name": "美居 - 北京总部基地美居酒店",
+        "address_query": "北京总部基地美居酒店",
+        "latitude": 39.825629,
+        "longitude": 116.291439,
+        "formatted_address": "北京市丰台区北京总部基地美居酒店"
+    },
+    {
+        "name": "海友 - 北京化工地铁站酒店",
+        "address_query": "海友北京化工地铁站酒店",
+        "latitude": 39.887368,
+        "longitude": 116.503524,
+        "formatted_address": "北京市朝阳区化工(地铁站)"
+    },
+    {
+        "name": "美居 - 北京通州运河商务区美居酒店",
+        "address_query": "北京通州运河商务区美居酒店",
+        "latitude": 39.926885,
+        "longitude": 116.68481,
+        "formatted_address": "北京市通州区北京通州运河商务区美居酒店"
+    },
+    {
+        "name": "美居 - 北京通州环球万达广场美居酒店",
+        "address_query": "北京通州环球万达广场美居酒店",
+        "latitude": 39.905233,
+        "longitude": 116.642944,
+        "formatted_address": "北京市通州区万达广场(北京通州店)"
+    },
+    {
+        "name": "美居 - 北京通州环球度假区美居酒店",
+        "address_query": "北京通州环球度假区美居酒店",
+        "latitude": 39.874877,
+        "longitude": 116.663236,
+        "formatted_address": "北京市通州区北京通州环球度假区美居酒店"
+    },
+    {
+        "name": "CitiGO - 北京总部基地CitiGO欢阁酒店",
+        "address_query": "北京总部基地CitiGO欢阁酒店",
+        "latitude": 39.826648,
+        "longitude": 116.293187,
+        "formatted_address": "北京市丰台区北京总部基地CitiGO欢阁酒店"
+    },
+    {
+        "name": "漫心 - 北京西站漫心酒店",
+        "address_query": "北京西站漫心酒店",
+        "latitude": 39.886136,
+        "longitude": 116.318085,
+        "formatted_address": "北京市丰台区北京西站漫心酒店"
+    },
+    {
+        "name": "漫心 - 北京总部基地漫心酒店",
+        "address_query": "北京总部基地漫心酒店",
+        "latitude": 39.829127,
+        "longitude": 116.289084,
+        "formatted_address": "北京市丰台区丰台总部基地"
+    },
+    {
+        "name": "漫心 - 北京南站天坛漫心酒店",
+        "address_query": "北京南站天坛漫心酒店",
+        "latitude": 39.876239,
+        "longitude": 116.421672,
+        "formatted_address": "北京市东城区北京天坛漫心酒店"
+    },
+    {
+        "name": "城际 - 北京大兴国际机场城际酒店",
+        "address_query": "北京大兴国际机场城际酒店",
+        "latitude": 39.527119,
+        "longitude": 116.412937,
+        "formatted_address": "北京市大兴区北京大兴国际机场城际酒店"
+    },
+    {
+        "name": "桔子水晶 - 北京五棵松京荟广场桔子水晶酒店",
+        "address_query": "北京五棵松京荟广场桔子水晶酒店",
+        "latitude": 39.891409,
+        "longitude": 116.300621,
+        "formatted_address": "北京市海淀区五棵松桔子水晶(吴家场路店)"
+    },
+    {
+        "name": "桔子水晶 - 北京南站木樨园桔子水晶酒店",
+        "address_query": "北京南站木樨园桔子水晶酒店",
+        "latitude": 39.855823,
+        "longitude": 116.407059,
+        "formatted_address": "北京市丰台区北京南站木樨园桔子水晶酒店"
+    },
+    {
+        "name": "桔子水晶 - 北京丽泽商务区天坛医院桔子水晶酒店",
+        "address_query": "北京丽泽商务区天坛医院桔子水晶酒店",
+        "latitude": 39.894316,
+        "longitude": 116.41951,
+        "formatted_address": "北京市东城区天坛桔子水晶酒店(崇文门店)"
+    },
+    {
+        "name": "桔子水晶 - 北京南站洋桥桔子水晶酒店",
+        "address_query": "北京南站洋桥桔子水晶酒店",
+        "latitude": 39.852028,
+        "longitude": 116.38635,
+        "formatted_address": "北京市丰台区北京南站洋桥桔子水晶酒店"
+    },
+    {
+        "name": "桔子水晶 - 北京丽泽商务区万丰路桔子水晶酒店",
+        "address_query": "北京丽泽商务区万丰路桔子水晶酒店",
+        "latitude": 39.869236,
+        "longitude": 116.289262,
+        "formatted_address": "北京市丰台区丽泽商务区北京万丰路桔子水晶酒店"
+    },
+    {
+        "name": "桔子水晶 - 北京西站南广场桔子水晶酒店",
+        "address_query": "北京西站南广场桔子水晶酒店",
+        "latitude": 39.894316,
+        "longitude": 116.41951,
+        "formatted_address": "北京市东城区桔子水晶酒店(崇文门店)"
+    },
+    {
+        "name": "桔子水晶 - 北京总部基地桔子水晶酒店",
+        "address_query": "北京总部基地桔子水晶酒店",
+        "latitude": 39.823923,
+        "longitude": 116.290768,
+        "formatted_address": "北京市丰台区丰台总部基地桔子水晶酒店(总部基地店)"
+    },
+    {
+        "name": "桔子水晶 - 北京国贸商务区四惠桔子水晶酒店",
+        "address_query": "北京国贸商务区四惠桔子水晶酒店",
+        "latitude": 39.909256,
+        "longitude": 116.52047,
+        "formatted_address": "北京市朝阳区北京国贸商务区四惠桔子水晶酒店"
+    },
+    {
+        "name": "桔子水晶 - 北京新国展祥云小镇桔子水晶酒店",
+        "address_query": "北京新国展祥云小镇桔子水晶酒店",
+        "latitude": 39.917822,
+        "longitude": 116.443468,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)水晶酒店"
+    },
+    {
+        "name": "桔子水晶 - 北京亦庄京东智能产业园桔子水晶酒店",
+        "address_query": "北京亦庄京东智能产业园桔子水晶酒店",
+        "latitude": 39.917822,
+        "longitude": 116.443468,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)水晶酒店"
+    },
+    {
+        "name": "桔子水晶 - 北京通州环球度假区桔子水晶酒店",
+        "address_query": "北京通州环球度假区桔子水晶酒店",
+        "latitude": 39.854556,
+        "longitude": 116.681936,
+        "formatted_address": "北京市通州区环球度假区"
+    },
+    {
+        "name": "桔子水晶 - 北京朝阳站朝阳公园桔子水晶酒店",
+        "address_query": "北京朝阳站朝阳公园桔子水晶酒店",
+        "latitude": 39.923623,
+        "longitude": 116.494056,
+        "formatted_address": "北京市朝阳区北京朝阳站朝阳公园桔子水晶酒店"
+    },
+    {
+        "name": "桔子水晶 - 北京新国展首都机场桔子水晶酒店",
+        "address_query": "北京新国展首都机场桔子水晶酒店",
+        "latitude": 39.917822,
+        "longitude": 116.443468,
+        "formatted_address": "北京市朝阳区北京(悠唐购物中心店)水晶酒店"
+    },
+    {
+        "name": "桔子水晶 - 北京南站桔子水晶酒店",
+        "address_query": "北京南站桔子水晶酒店",
+        "latitude": 39.877758,
+        "longitude": 116.360357,
+        "formatted_address": "北京市西城区北京南站桔子水晶酒店"
+    },
+    {
+        "name": "桔子水晶 - 北京首都国际会展中心桔子水晶酒店",
+        "address_query": "北京首都国际会展中心桔子水晶酒店",
+        "latitude": 40.080359,
+        "longitude": 116.544633,
+        "formatted_address": "北京市顺义区北京首都国际会展中心桔子水晶酒店"
+    },
+    {
+        "name": "桔子水晶 - 北京亦庄经济开发区京东集团桔子水晶酒店",
+        "address_query": "北京亦庄经济开发区京东集团桔子水晶酒店",
+        "latitude": 39.894316,
+        "longitude": 116.41951,
+        "formatted_address": "北京市东城区京东(北京天坛站)桔子水晶酒店(崇文门店)"
+    }
+]
