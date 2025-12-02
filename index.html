@@ -593,11 +593,8 @@
             let first = -1;
             for (let i = 0; i < markers.length; i++) {
                 const it = hotelList[i] || {};
-                const sn = getShortName(it.name || '').toLowerCase();
-                const nm = (it.name || '').toLowerCase();
                 const aq = (it.address_query || '').toLowerCase();
-                const addr = (it.formatted_address || '').toLowerCase();
-                const match = !kw || sn.indexOf(kw) >= 0 || nm.indexOf(kw) >= 0 || aq.indexOf(kw) >= 0 || addr.indexOf(kw) >= 0;
+                const match = !kw || aq.indexOf(kw) >= 0;
                 if (match) {
                     listItems[i].style.display = '';
                     markers[i].setMap(map);
